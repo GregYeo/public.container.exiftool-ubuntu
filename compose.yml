@@ -1,0 +1,5 @@
+services:
+  exiftool-ubuntu24:
+    image: ${ORG_PREFIX}public.container.exiftool-ubuntu:${VERSION_TAG:-exiftool-ubuntu24-latest}
+    build: .
+    command: exiftool -ver
